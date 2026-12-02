@@ -1,0 +1,6 @@
+FEN, perft 44/1920, facing kings, legal recommendation PASS { move: [ 64, 1 ], score: 350, depth: 3, nodes: 1960 }
+calibration shift 0: 90/90, correction 0,0
+calibration shift 2: 90/90, correction -2,-2
+calibration shift -2: 90/90, correction 2,2
+calibration shift 4: 90/90, correction -4,-4
+calibration shift -4: 90/90, correction 4,4
